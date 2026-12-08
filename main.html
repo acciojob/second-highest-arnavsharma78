@@ -10,7 +10,20 @@
 	<script>
 		function secondHighest(arr) {
 			//Write your code here
-			
+			let highest = -Infinity;
+  let second = -Infinity;
+
+  for (let i = 0; i < arr.length; i++) {
+    const val = arr[i];
+    if (val > highest) {
+      second = highest;
+      highest = val;
+    } else if (val > second && val < highest) {
+      second = val;
+    }
+  }
+
+  return second;
 		}
 
 		function Main() {
